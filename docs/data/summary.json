@@ -9,8 +9,8 @@
   "total_30d_usd": 0
  },
  "first_prediction_at": "2026-10-06T20:08:45.296053+00:00",
- "generated_at": "2026-12-21T21:30:15.675018+00:00",
- "generated_et": "2026-12-21 16:30 ET",
+ "generated_at": "2026-12-22T21:30:11.344508+00:00",
+ "generated_et": "2026-12-22 16:30 ET",
  "insider_buys_total": 71,
  "ledger": {
   "by_kind": {
@@ -27,7 +27,7 @@
   "head_recorded_at": "2026-10-15T07:36:01.821017+00:00",
   "head_seq": 1088,
   "verified": true,
-  "verified_at": "2026-12-21T21:30:15.675018+00:00"
+  "verified_at": "2026-12-22T21:30:11.344508+00:00"
  },
  "news_total": 7120,
  "predictions_total": 1051,
